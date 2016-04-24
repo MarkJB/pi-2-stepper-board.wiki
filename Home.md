@@ -1,6 +1,6 @@
 Welcome to the pi-2-stepper-board wiki!
 
-[/images/IMG_20160419_204205203"]
+[[/images/IMG_20160419_204205203"]]
 
 [[Basic assembly guide|ASSEMBLY]].
 
