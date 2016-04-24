@@ -6,8 +6,7 @@ Bill of Materials (BOM)
 
 Qty | Item
 --- | ---
- 1 | PCB
-
+1 | PCB
 1 | Arduino Pro Mini (3.3v @ 8MHz)
 1 | DC2DC module
 2 | DRV8825
