@@ -19,7 +19,7 @@ Qty | Item | Source
 2 | 7way male header pins | Tayda Electronics A-197
 4 | 4way male header pins | Tayda Electronics A-197
 3 | 3way male header pins | Tayda Electronics A-197
-2 | 2way male header pins | Tayda Electronics A-197
+6 | 2way male header pins | Tayda Electronics A-197
 4 | 2 pin Jumper | Tayda Electronics A-1324
 4 | 12mm M2.5 stand-offs | ebay 
 8 | 5mm M2.5 screws | ebay
