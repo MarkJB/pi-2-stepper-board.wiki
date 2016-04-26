@@ -14,7 +14,7 @@ Qty | Item | Source
 2 | 100uF through hole 25v capacitor | Tayda Electronics A-4541
 1 | 40way (20x2) female header socket | ebay
 4 | 8way (8x1) female header socket | Tayda Electronics A-1305
-2 | 10way (10x1) female header socket | Tayda Electronics A-1306
+2 | 12way (10x1) female header socket | Tayda Electronics A-1306
 5 | 2way female header socket | ebay
 2 | 7way male header pins | Tayda Electronics A-197
 4 | 4way male header pins | Tayda Electronics A-197
