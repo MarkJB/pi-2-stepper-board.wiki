@@ -6,7 +6,7 @@ Next solder the capacitors C1 & C2 (100uF 25v). Note the polarity. Negative on c
 
 [[images/IMG_20160419_190636823.jpg]]
 
-Next soldering the push switch SW1 and LED D1. Note the polarity of the LED if fitting a single colour LED (v1.01b boards support bi-colour LEDS which will work whatever way round you solder it, but the expected colours it then displays might be wrong - will update if/when I try it). The flat notch should face toward the header pins.
+Next solder in the push switch SW1 and LED D1. Note the polarity of the LED if fitting a single colour LED (v1.01b boards support bi-colour LEDS which will work whatever way round you solder it, but the expected colours it then displays might be wrong - will update if/when I try it). The flat notch should face toward the header pins.
 
 [[images/IMG_20160419_191705519.jpg]]
 
