@@ -6,7 +6,7 @@ Next solder the capacitors C1 & C2 (100uF 25v). Note the polarity. Negative on c
 
 [[images/IMG_20160419_190636823.jpg]]
 
-Next solder in the push switch SW1 and LED D1. Note the polarity of the LED if fitting a single colour LED (v1.01b boards support bi-colour LEDS which will work whatever way round you solder it, but the expected colours it then displays might be wrong - will update if/when I try it). The flat notch should face toward the header pins.
+Next solder in the push switch SW1 and LED D1. Note the polarity of the LED if fitting a single colour LED. The flat notch should face toward the header pins. (v1.01b boards support bi-colour LEDS which will work whatever way round you solder it, but the expected colours it then displays might be wrong - will update if/when I try it). 
 
 [[images/IMG_20160419_191705519.jpg]]
 
@@ -36,11 +36,11 @@ With P10 unjumpered the HAT will not supply power to the Raspberry Pi (unless th
 
 With P10 unjumpered, fit the DSUN DC2DC module (solder the header pins to the bottom of the module if not done already) noting the correct polarity indicated by the arrow. 
 
-Next connect the DC power (12-24v @ ~25W), slide the power switch to 'On' and measure the output voltage of the DC2DC module on the two pins nearest the Arduino. Note: The DC voltage from your chosen PSU will be directly connected to the stepper drivers.
+Next connect the DC power (12-24v @ ~25W), slide the power switch to 'On' and measure the output voltage of the DC2DC module on the two pins nearest the Arduino. Note: The DC voltage from your chosen PSU will be directly connected to the stepper drivers and will also be present on the Aux headers that also provide vIN. To that end, its probably safer to stick to a 12v PSU.
 
 [[images/adjusting_dc2dc.jpg]]
 
-Adjust the potentiometer until the output voltage is between 5v and 5.25v (this voltage will be going directly into your Raspberry Pi without any circuit protection so if the voltage you set is above 5.25v you will probably kill your Raspberry Pi - I take no responsibility for any damage caused - you have been warned! 
+Adjust the potentiometer until the output voltage is between 5v and 5.25v (this voltage will be going directly into your Raspberry Pi without any circuit protection so if the voltage you set is above 5.25v you will probably kill your Raspberry Pi - I take no responsibility for any damage caused - you have been warned! Repeatedly... Oh yeah, did I mention that this could kill your Raspberry Pi? 
 
 With the voltage set correctly, turn the power off and fit the Arduino. Turn the power on again and some LEDs should light up on the Arduino. Measure the voltage at pin 6 and 7 of P7 (SPI Aux). It should be 3.3v supplied by the Arduino.
 
