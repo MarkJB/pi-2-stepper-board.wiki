@@ -36,7 +36,7 @@ With P10 unjumpered the HAT will not supply power to the Raspberry Pi (unless th
 
 With P10 unjumpered, fit the DSUN DC2DC module (solder the header pins to the bottom of the module if not done already) noting the correct polarity indicated by the arrow. 
 
-Next connect the DC power (12-24v @ ~25W), slide the power switch to 'On' and measure the output voltage of the DC2DC module on the two pins nearest the Arduino. Note: The DC voltage from your chosen PSU will be directly connected to the stepper drivers and will also be present on the Aux headers that also provide vIN. To that end, its probably safer to stick to a 12v PSU.
+Next connect the DC power (12-24v @ ~25W), slide the power switch to 'On' and measure the output voltage of the DC2DC module on the two pins nearest the Arduino. Note: The DC voltage from your chosen PSU will be directly connected to the stepper drivers and will also be present on the Aux headers that also provide Vin. To that end, its probably safer to stick to a 12v PSU.
 
 [[images/adjusting_dc2dc.jpg]]
 
