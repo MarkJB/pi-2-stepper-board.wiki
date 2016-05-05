@@ -42,9 +42,9 @@ Next connect the DC power (12-24v @ ~25W), slide the power switch to 'On' and me
 
 Adjust the potentiometer until the output voltage is between 5v and 5.25v (this voltage will be going directly into your Raspberry Pi without any circuit protection so if the voltage you set is above 5.25v you will probably kill your Raspberry Pi - I take no responsibility for any damage caused - you have been warned! Repeatedly... Oh yeah, did I mention that this could kill your Raspberry Pi? 
 
-With the voltage set correctly, turn the power off and fit the Arduino. Turn the power on again and some LEDs should light up on the Arduino. Measure the voltage at pin 6 and 7 of P7 (SPI Aux). It should be 3.3v supplied by the Arduino.
+With the voltage set correctly, turn the power off, remove the DC2DC module and fit a jumper to P10 (if not using the surface mount back-feed circuit). Refit the DC2DC module and fit the Arduino. Turn the power on again and some LEDs should light up on the Arduino. Measure the voltage at pin 6 and 7 of P7 (SPI Aux). It should be 3.3v supplied by the Arduino.
 
-Turn the power off again and plug your board into your Raspberry Pi, remove the DC2DC module and fit a jumper to P10 (if not using the surface mount back-feed circuit). Refit the DC2DC module. Turn on the power and your Raspberry Pi should boot.
+Turn the power off again and plug your board into your Raspberry Pi Turn on the power and your Raspberry Pi should boot.
 
 If all is well, shutdown the Pi and turn off the power and fit the stepper drivers.
 
