@@ -48,16 +48,4 @@ Turn the power off again and plug your board into your Raspberry Pi Turn on the 
 
 If all is well, shutdown the Pi and turn off the power and fit the stepper drivers.
 
-Next is the software config - setting up the serial port to work with the GPIO pins as a bit of a faff - stream line the process and document here.
-
-Once the serial port is working you can update the firmware directly from the Pi by installing the Arduino IDE (should also document the command line procedure for programming the Arduino). 
-
-Install the Arduino IDE with `sudo apt-get install arduino`
-
-It should do its thing and create an 'Electronics' entry in the program menu. Run the IDE from there.
-
-Flashing the firmware requires you to manually reset the Arduino (push the reset button) as soon as the IDE says uploading.
-
-There is also an issue with vPiP not starting comms correctly as it is expecting the Arduino to reset as soon as a serial connection is established but that doesn't happen with the Pro Mini. You can get things running by pressing the reset button on the Pro Mini.
-
-Thats all I have right now...
+Next: [[software config]]
