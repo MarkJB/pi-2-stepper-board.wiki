@@ -8,7 +8,7 @@ This explains how to setup the serial port to work with the GPIO pins.
 ```
 KERNEL=="ttyAMA0", SYMLINK+="ttyS0",GROUP="dialout",MODE:=0666
 KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666
-```
+```  
 4. Reboot
 5. Use `/dev/ttyS0`
 
