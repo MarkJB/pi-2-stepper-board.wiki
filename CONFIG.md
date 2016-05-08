@@ -5,8 +5,8 @@ This explains how to setup the serial port to work with the GPIO pins.
 1. Jumper pins 1&2 & 3&4 on JP6 (COM)
 2. Disable serial with raspi-config
 3. Create `/etc/udev/rules.d/80-vpip.rules` with the following content:
-...KERNEL=="ttyAMA0", SYMLINK+="ttyS0",GROUP="dialout",MODE:=0666
-...KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666
+..KERNEL=="ttyAMA0", SYMLINK+="ttyS0",GROUP="dialout",MODE:=0666
+..KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666
 4. Reboot
 5. Use `/dev/ttyS0`
 
