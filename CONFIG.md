@@ -29,8 +29,9 @@ To do that we need the Arduino IDE. We can install it from a terminal window by 
 
 It should do its thing and create an 'Electronics' entry in the program menu, with Arduino in it. Run the Arduino IDE from there.
 
-Select the board type (Tools->Board->Arduino Pro or Pro Mini (3.3v, 8MHz) w/ ATmega328)
-Select the serial port (Tools->Serial Port->/dev/ttyS0)
+Select the board type (Tools->Board->Arduino Pro or Pro Mini (3.3v, 8MHz) w/ ATmega328).
+
+Select the serial port (Tools->Serial Port->/dev/ttyS0).
 
 Open the 'Blink' example (File->Examples->Basics->Blink)
 
