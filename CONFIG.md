@@ -35,7 +35,9 @@ Select the serial port (Tools->Serial Port->/dev/ttyS0).
 
 Open the 'Blink' example (File->Examples->Basics->Blink)
 
-Now try uploading that to the Arduino to make sure everything is working. Flashing the firmware requires you to manually reset the Arduino (push the reset button) as soon as the IDE says uploading.
+Now try uploading that to the Arduino to make sure everything is working (I like to edit the default values to create a distinct flashing pattern so I know it worked as most of the Arduinos I have tried usually have the blink program installed by the factory). 
+
+Note: Flashing the firmware requires you to manually reset the Arduino (push the reset button) as soon as the IDE says uploading.
 
 To upload the vPiP firmware first we need a copy of the vPiP repository.
 
