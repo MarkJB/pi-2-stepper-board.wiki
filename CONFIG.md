@@ -10,6 +10,7 @@ KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666
 ```
 4. Reboot
 5. Use `/dev/ttyS0`
+
 **end of tl;dr**
 
 Put jumpers on Pins 1&2 and 3&4 on P6 (COM) otherwise the Arduino and Pi can't talk!
