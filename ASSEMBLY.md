@@ -48,4 +48,4 @@ Turn the power off again and plug your board into your Raspberry Pi Turn on the 
 
 If all is well, shutdown the Pi and turn off the power and fit the stepper drivers.
 
-Next: [[software config]]
+Next: [[CONFIG]]
