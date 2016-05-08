@@ -14,9 +14,8 @@ Next we need to create a udev rules file to link the serial port with the port n
 
 From a terminal window, run `sudo nano /etc/udev/rules.d/80-vpip.rules` and paste the following text into the file.
 
-`KERNEL=="ttyAMA0", SYMLINK+="ttyS0",GROUP="dialout",MODE:=0666
-
-KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666`
+`KERNEL=="ttyAMA0", SYMLINK+="ttyS0",GROUP="dialout",MODE:=0666`
+`KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666`
 
 Save and exit.
 
