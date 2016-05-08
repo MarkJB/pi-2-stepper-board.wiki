@@ -31,7 +31,7 @@ It should do its thing and create an 'Electronics' entry in the program menu, wi
 
 Select the board type (Tools->Board->Arduino Pro or Pro Mini (3.3v, 8MHz) w/ ATmega328).
 
-Select the serial port (Tools->Serial Port->/dev/ttyS0).
+Select the serial port (Tools->Serial Port->/dev/ttyS0). Note: You may have to tell vPiP to use /dev/ttyS0 as well.
 
 Open the 'Blink' example (File->Examples->Basics->Blink)
 
