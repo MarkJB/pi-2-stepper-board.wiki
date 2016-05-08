@@ -1,6 +1,7 @@
 This explains how to setup the serial port to work with the GPIO pins.
 
 **tl;dr**
+
 1. Jumper pins 1&2 & 3&4 on JP6 (COM)
 2. Disable serial with raspi-config
 3. Create `/etc/udev/rules.d/80-vpip.rules` with the following content
