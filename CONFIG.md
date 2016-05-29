@@ -1,5 +1,9 @@
 This explains how to setup the serial port to work with the GPIO pins.
 
+Don't forget to put jumpers on Pins 1&2 and 3&4 on P6 (COM) otherwise the Arduino and Pi can't talk!
+
+[[images/IMG_20160529_153908282.jpg]]
+
 **Raspbian Jessie 2016-05-10**
 
 Due to some changes in this distro, getting the 'fast' UART mapped back to GPIO 14 & 15 is a bit easier but it has been hit and miss in my testing. If this doesn't work, reimage and try again.
@@ -19,10 +23,6 @@ Download and extract the Arduino IDE for ARM from arduino.cc (the version instal
 Find and run the 'arduino' file. You can do this in a terminal window by navigating to the directory where you extracted the Arduino IDE, then as the pi user run `./arduino`. You can also launch it from the file explorer by double clicking the 'arduino' file. Alternativley you can install the IDE by running the install.sh script as root. The Arduino IDE will then be shown in the Programming menu.
 
 **Raspbian Jessie 2016-03-18 and earlier (maybe)**
-
-Put jumpers on Pins 1&2 and 3&4 on P6 (COM) otherwise the Arduino and Pi can't talk!
-
-These instructions are for Raspbian Jessie.
 
 First we need to disable the default settings (by default it is possible to log in to the Pi using a serial connection on the GPIO pins. These settings disable that feature.).
 
