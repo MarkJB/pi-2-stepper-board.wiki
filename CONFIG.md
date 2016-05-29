@@ -1,17 +1,24 @@
 This explains how to setup the serial port to work with the GPIO pins.
 
-**tl;dr**
+**Raspbian Jessie 2016-05-10**
 
-1. Jumper pins 1&2 & 3&4 on JP6 (COM)
-2. Disable serial with raspi-config
-3. Create `/etc/udev/rules.d/80-vpip.rules` with the following content:
-   
-   KERNEL=="ttyAMA0", SYMLINK+="ttyS0",GROUP="dialout",MODE:=0666  
-   KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666  
-4. Reboot
-5. Use `/dev/ttyS0`
+Due to some changes in this distro, getting the 'fast' UART mapped back to GPIO 14 & 15 is a bit easier but it has been hit and miss in my testing. If this doesn't work, reimage and try again.
 
-**end of tl;dr**
+`sudo apt-get update && sudo apt-get -y upgrade`
+
+Disable serial port log-in with raspi-config. 
+`sudo raspi-config`
+From the menu choose 'Advanced Options' then 'Serial' and choose 'No'
+
+Edit /boot/config.txt with `sudo nano /boot/config.txt`, find and change `enable_uart=0` to `enable_uart=1`. Also add `dtoverlay=pi3-disable-bt`. Save and exit the file
+
+Reboot your Raspberry Pi with `sudo reboot`
+
+Download and extract the Arduino IDE for ARM from arduino.cc (the version installed by apt-get will not work).
+
+Find and run the 'arduino' file. You can do this in a terminal window by navigating to the directory where you extracted the Arduino IDE, then as the pi user run `./arduino`. You can also launch it from the file explorer by double clicking the 'arduino' file. Alternativley you can install the IDE by running the install.sh script as root. The Arduino IDE will then be shown in the Programming menu.
+
+**Raspbian Jessie 2016-03-18 and earlier (maybe)**
 
 Put jumpers on Pins 1&2 and 3&4 on P6 (COM) otherwise the Arduino and Pi can't talk!
 
