@@ -28,42 +28,14 @@ You can use /dev/ttyAMA0 or /dev/serial0 as the target port in the vPiP config.
 
 ___
 
-**Raspbian Jessie 2016-03-18 and earlier (maybe)**
-
-First we need to disable the default settings (by default it is possible to log in to the Pi using a serial connection on the GPIO pins. These settings disable that feature.).
-
-From a terminal window, run `sudo raspi-config`
-
-From the menu choose 'Advanced Options' then 'Serial' and choose 'No'
-
-Next we need to create a udev rules file to link the serial port with the port name that the Arduino will use.
-
-From a terminal window, run `sudo nano /etc/udev/rules.d/80-vpip.rules` and paste the following text into the file.
-
-```
-KERNEL=="ttyAMA0", SYMLINK+="ttyS0",GROUP="dialout",MODE:=0666
-KERNEL=="ttyACM0", SYMLINK+="ttyS1",GROUP="dialout",MODE:=0666
-```
-
-Save and exit.
-
-Reboot the Pi.
-
-You can now use /dev/ttyS0 for the Arduino IDE and for vPiP.
-
-___
 
 **Uploading the firmware**
 
 At this point the serial port should be working and you can update the firmware directly from the Pi.
 
-To do that we need the Arduino IDE. We can install it from a terminal window by running `sudo apt-get install arduino`
-
-It should do its thing and create an 'Electronics' entry in the program menu, with Arduino in it. Run the Arduino IDE from there.
-
-Select the board type (Tools->Board->Arduino Pro or Pro Mini (3.3v, 8MHz) w/ ATmega328).
-
-Select the serial port appropriate to the build of Raspbian you are running.
+Run the IDE and select the board type (Tools->Board->"Arduino Pro or Pro Mini").
+Next select the processor type (Tools->Processor->"ATmega328 (3.3v, 8MHz)").
+Then select the serial port (Tools->Port->"/dev/ttyAMA0").
 
 Open the 'Blink' example (File->Examples->Basics->Blink)
 
