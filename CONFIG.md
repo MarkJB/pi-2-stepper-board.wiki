@@ -14,7 +14,7 @@ Due to some changes in this distro, getting the 'fast' UART mapped back to GPIO 
 Run `sudo raspi-config`
 From the menu choose 'Advanced Options' then 'Serial' and choose 'No'
 
-3) Edit /boot/config.txt with `sudo nano /boot/config.txt`, find and change `enable_uart=0` to `enable_uart=1`. Also add `dtoverlay=pi3-disable-bt`. Save and exit the file
+3) Edit /boot/config.txt with `sudo nano /boot/config.txt`, find and change `enable_uart=0` to `enable_uart=1`. Also add `dtoverlay=pi3-disable-bt` at the end of the file. Save and exit by pressing 'ctrl-x' followed by 'y'.
 
 4) Reboot your Raspberry Pi with `sudo reboot`
 
