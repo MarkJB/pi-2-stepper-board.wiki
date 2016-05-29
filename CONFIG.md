@@ -20,7 +20,9 @@ From the menu choose 'Advanced Options' then 'Serial' and choose 'No'
 
 5) When your Pi has rebooted, download and extract the Arduino IDE for ARM from arduino.cc (the version installed by apt-get will not work).
 
-Find and run the 'arduino' file. You can do this in a terminal window by navigating to the directory where you extracted the Arduino IDE, then as the pi user run `./arduino`. You can also launch it from the file explorer by double clicking the 'arduino' file. Alternativley you can install the IDE by running the install.sh script as root. The Arduino IDE will then be shown in the Programming menu.
+Find and run the 'arduino' file. You can do this in a terminal window by navigating to the directory where you extracted the Arduino IDE, then as the pi user run `./arduino`. You can also launch it from the file explorer by double clicking the 'arduino' file. 
+
+Alternativley you can install the IDE by running the install.sh script as root with `sudo ./install.sh` from the extracted directory. The Arduino IDE shortcut will then be shown in the Programming menu and on the desktop.
 
 The serial port in the IDE will be ttyAMA0.
 
