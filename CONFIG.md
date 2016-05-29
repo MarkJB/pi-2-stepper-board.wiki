@@ -18,7 +18,7 @@ From the menu choose 'Advanced Options' then 'Serial' and choose 'No'
 
 4) Reboot your Raspberry Pi with `sudo reboot`
 
-5) Download and extract the Arduino IDE for ARM from arduino.cc (the version installed by apt-get will not work).
+5) When your Pi has rebooted, download and extract the Arduino IDE for ARM from arduino.cc (the version installed by apt-get will not work).
 
 Find and run the 'arduino' file. You can do this in a terminal window by navigating to the directory where you extracted the Arduino IDE, then as the pi user run `./arduino`. You can also launch it from the file explorer by double clicking the 'arduino' file. Alternativley you can install the IDE by running the install.sh script as root. The Arduino IDE will then be shown in the Programming menu.
 
