@@ -8,17 +8,17 @@ Don't forget to put jumpers on Pins 1&2 and 3&4 on P6 (COM) otherwise the Arduin
 
 Due to some changes in this distro, getting the 'fast' UART mapped back to GPIO 14 & 15 is a bit easier but it has been hit and miss in my testing. If this doesn't work, reimage and try again.
 
-`sudo apt-get update && sudo apt-get -y upgrade`
+1) In a terminal window run `sudo apt-get update && sudo apt-get -y upgrade`
 
-Disable serial port log-in with raspi-config. 
-`sudo raspi-config`
+2) Then disable serial port log-in with raspi-config. 
+Run `sudo raspi-config`
 From the menu choose 'Advanced Options' then 'Serial' and choose 'No'
 
-Edit /boot/config.txt with `sudo nano /boot/config.txt`, find and change `enable_uart=0` to `enable_uart=1`. Also add `dtoverlay=pi3-disable-bt`. Save and exit the file
+3) Edit /boot/config.txt with `sudo nano /boot/config.txt`, find and change `enable_uart=0` to `enable_uart=1`. Also add `dtoverlay=pi3-disable-bt`. Save and exit the file
 
-Reboot your Raspberry Pi with `sudo reboot`
+4) Reboot your Raspberry Pi with `sudo reboot`
 
-Download and extract the Arduino IDE for ARM from arduino.cc (the version installed by apt-get will not work).
+5) Download and extract the Arduino IDE for ARM from arduino.cc (the version installed by apt-get will not work).
 
 Find and run the 'arduino' file. You can do this in a terminal window by navigating to the directory where you extracted the Arduino IDE, then as the pi user run `./arduino`. You can also launch it from the file explorer by double clicking the 'arduino' file. Alternativley you can install the IDE by running the install.sh script as root. The Arduino IDE will then be shown in the Programming menu.
 
