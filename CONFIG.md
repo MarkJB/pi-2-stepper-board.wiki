@@ -22,6 +22,12 @@ Download and extract the Arduino IDE for ARM from arduino.cc (the version instal
 
 Find and run the 'arduino' file. You can do this in a terminal window by navigating to the directory where you extracted the Arduino IDE, then as the pi user run `./arduino`. You can also launch it from the file explorer by double clicking the 'arduino' file. Alternativley you can install the IDE by running the install.sh script as root. The Arduino IDE will then be shown in the Programming menu.
 
+The serial port in the IDE will be ttyAMA0.
+
+You can use /dev/ttyAMA0 or /dev/serial0 as the target port in the vPiP config.
+
+___
+
 **Raspbian Jessie 2016-03-18 and earlier (maybe)**
 
 First we need to disable the default settings (by default it is possible to log in to the Pi using a serial connection on the GPIO pins. These settings disable that feature.).
@@ -43,6 +49,12 @@ Save and exit.
 
 Reboot the Pi.
 
+You can now use /dev/ttyS0 for the Arduino IDE and for vPiP.
+
+___
+
+**Uploading the firmware**
+
 At this point the serial port should be working and you can update the firmware directly from the Pi.
 
 To do that we need the Arduino IDE. We can install it from a terminal window by running `sudo apt-get install arduino`
@@ -51,7 +63,7 @@ It should do its thing and create an 'Electronics' entry in the program menu, wi
 
 Select the board type (Tools->Board->Arduino Pro or Pro Mini (3.3v, 8MHz) w/ ATmega328).
 
-Select the serial port (Tools->Serial Port->/dev/ttyS0). Note: You may have to tell vPiP to use /dev/ttyS0 as well.
+Select the serial port appropriate to the build of Raspbian you are running.
 
 Open the 'Blink' example (File->Examples->Basics->Blink)
 
